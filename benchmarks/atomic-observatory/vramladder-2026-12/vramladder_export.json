@@ -9,6 +9,7 @@
     "discovered_run_records": 126,
     "canonical_model_identities": 48,
     "model_quantization_pairs": 54,
+    "explicit_quantization_labels": 13,
     "registered_engine_identities": 7,
     "engine_families": [
       "HotRod",
