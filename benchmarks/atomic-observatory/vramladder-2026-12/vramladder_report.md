@@ -59,7 +59,7 @@ BENCH-GSQ-MTP-001 compared the same original Qwen4 GSQ-RCO IQ3_XXS + Q8 PLE, Rus
 | 3 | 129.1 | 1,152/1,152 | Screening only |
 | 4 | 117.7 | 1,224/1,224 | Screening only |
 
-The 8K rows show the same ordering (79.1, 109.1, 121.7, 128.3 and 116.9 tok/s for MTP0–4). These short screening prompts appear favorable to drafting; acceptance counts must be interpreted in the context of that controlled workload. RustingStrata records MTP explicitly. The repochad-bench schema does not expose a dedicated MTP field, and speculative rows are excluded from VRAM Ladder's conventional ranges. Request a separate owner-report/review entry for these results.
+The 8K rows show the same ordering (79.1, 109.1, 121.7, 128.3 and 116.9 tok/s for MTP0–4). These short screening prompts appear favorable to drafting; acceptance counts must be interpreted in the context of that controlled workload. RustingStrata records MTP explicitly. The repochad-bench schema does not expose a dedicated MTP field, and speculative rows are excluded from VRAM Ladder's conventional ranges. The separate table follows the site's [RTX 5070 report format for runs with a drafter](https://vramladder.com/gpu/rtx-5070/qwen4-35b-a3b/), which identifies workload, draft model, decode speed, context and same-source baselines where available. Request a separate owner-report/review entry for these results.
 
 ## Long context and memory behavior
 
