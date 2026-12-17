@@ -1,0 +1,626 @@
+{
+  "schema_version": "vramladder-publication-tracker-1",
+  "external_submissions": [],
+  "owner_report": {
+    "status": "public_report_published_manual_editorial_request_not_sent",
+    "route": "Official RepoChad YouTube contact options (VRAM Ladder privacy page)",
+    "public_report_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+    "request_sent_at": null,
+    "review_reason": "Owner/editorial review required for RustingStrata, MTP and historical records."
+  },
+  "records": [
+    {
+      "local_run_id": "bench-014-zephyrus-qwen4-q3ks-20261207--qwen4-q3ks",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata Vulkan",
+        "version": "1.5.2",
+        "commit": null
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Q3_K_S",
+        "quantization": "Q3_K_S",
+        "sha256": null
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-gsq-mtp-001-qwen4-gsq-rco-msi-20261208--cal-mtp1-gpu-kv",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0-main",
+        "commit": "d3e48e267af153e76ca41fee5c58b7e86ee94b6f"
+      },
+      "model_attribution": {
+        "name": "Qwen4 GSQ-RCO IQ3_XXS · Q8 PLE · MTP1 · calibrated · KV gpu",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-gsq-mtp-001-qwen4-gsq-rco-msi-20261208--cal-mtp1-host-kv",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0-main",
+        "commit": "d3e48e267af153e76ca41fee5c58b7e86ee94b6f"
+      },
+      "model_attribution": {
+        "name": "Qwen4 GSQ-RCO IQ3_XXS · Q8 PLE · MTP1 · calibrated · KV host",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-gsq-mtp-001-qwen4-gsq-rco-msi-20261208--uncal-mtp0",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0-main",
+        "commit": "d3e48e267af153e76ca41fee5c58b7e86ee94b6f"
+      },
+      "model_attribution": {
+        "name": "Qwen4 GSQ-RCO IQ3_XXS · Q8 PLE · MTP0 · uncalibrated screening",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-gsq-mtp-001-qwen4-gsq-rco-msi-20261208--uncal-mtp1",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0-main",
+        "commit": "d3e48e267af153e76ca41fee5c58b7e86ee94b6f"
+      },
+      "model_attribution": {
+        "name": "Qwen4 GSQ-RCO IQ3_XXS · Q8 PLE · MTP1 · uncalibrated screening",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-gsq-mtp-001-qwen4-gsq-rco-msi-20261208--uncal-mtp2",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0-main",
+        "commit": "d3e48e267af153e76ca41fee5c58b7e86ee94b6f"
+      },
+      "model_attribution": {
+        "name": "Qwen4 GSQ-RCO IQ3_XXS · Q8 PLE · MTP2 · uncalibrated screening",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-gsq-mtp-001-qwen4-gsq-rco-msi-20261208--uncal-mtp3",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0-main",
+        "commit": "d3e48e267af153e76ca41fee5c58b7e86ee94b6f"
+      },
+      "model_attribution": {
+        "name": "Qwen4 GSQ-RCO IQ3_XXS · Q8 PLE · MTP3 · uncalibrated screening",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-gsq-mtp-001-qwen4-gsq-rco-msi-20261208--uncal-mtp4",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0-main",
+        "commit": "d3e48e267af153e76ca41fee5c58b7e86ee94b6f"
+      },
+      "model_attribution": {
+        "name": "Qwen4 GSQ-RCO IQ3_XXS · Q8 PLE · MTP4 · uncalibrated screening",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-kv-dynamic-001-20261212--dynamic-kv-grow-moe-1",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.8.1",
+        "commit": "18d0e6ad799a19bf9ce2efb627540eea345e6206"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE MTP1",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-kv-dynamic-001-20261212--static-256k-q8",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.8.1",
+        "commit": "18d0e6ad799a19bf9ce2efb627540eea345e6206"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE MTP1",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-prefill-001-rustingstrata-gsq-msi-20261211",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.8.1",
+        "commit": "02322fccfd09a2e841cc6b982864d7524eced4d9"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE MTP1",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-qwen4-opt-20261206",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.5.2",
+        "commit": "4cde89fe070188188c7b277149ba4b89aa21de76"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-152-qwen4-20261206",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.5.2",
+        "commit": "4cde89fe070188188c7b277149ba4b89aa21de76"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-170-qwen4-msi-20261208--baseline-v152",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.5.2",
+        "commit": "4cde89fe070188188c7b277149ba4b89aa21de76"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M — v1.5.2 original production baseline",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-170-qwen4-msi-20261208--v170-host-kv",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0",
+        "commit": "5b92d786be107f3abe40e2b5ae10184abdb056a7"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M — host KV Q8 (rejected)",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-170-qwen4-msi-20261208--v170-llama-numerics-f16",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0",
+        "commit": "5b92d786be107f3abe40e2b5ae10184abdb056a7"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M — llama-numerics with F16 KV (rejected)",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-170-qwen4-msi-20261208--v170-main",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0-main",
+        "commit": "d3e48e267af153e76ca41fee5c58b7e86ee94b6f"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M — v1.7.0 upstream main candidate",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-170-qwen4-msi-20261208--v170-main-draft-ngram16",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0-main",
+        "commit": "d3e48e267af153e76ca41fee5c58b7e86ee94b6f"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M — ngram-simple draft max 16",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-170-qwen4-msi-20261208--v170-main-draft-off",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0-main",
+        "commit": "d3e48e267af153e76ca41fee5c58b7e86ee94b6f"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M — draft OFF",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-170-qwen4-msi-20261208--v170-new-cal",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0",
+        "commit": "5b92d786be107f3abe40e2b5ae10184abdb056a7"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M — v1.7.0 with new calibration",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-170-qwen4-msi-20261208--v170-old-cal",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0",
+        "commit": "5b92d786be107f3abe40e2b5ae10184abdb056a7"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M — v1.7.0 using v1.5.2 calibration",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-170-qwen4-msi-20261208--v170-uncalibrated",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.7.0",
+        "commit": "5b92d786be107f3abe40e2b5ae10184abdb056a7"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M — v1.7.0 uncalibrated",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-181-qwen4-gsq-msi-20261209",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.8.1",
+        "commit": "02322fccfd09a2e841cc6b982864d7524eced4d9"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-182-qwen4-gsq-msi-20261210--calibrated-mtp1",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "rustingstrata",
+        "version": "1.8.2",
+        "commit": "441c65b1843118e764216cf3af4af5eb82ee3f31"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-182-qwen4-gsq-msi-20261210--calibrated-mtp2",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "rustingstrata",
+        "version": "1.8.2",
+        "commit": "441c65b1843118e764216cf3af4af5eb82ee3f31"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-182-qwen4-gsq-msi-20261210--calibrated-mtp3",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "rustingstrata",
+        "version": "1.8.2",
+        "commit": "441c65b1843118e764216cf3af4af5eb82ee3f31"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-182-qwen4-gsq-msi-20261210--calibrated-mtp4",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "rustingstrata",
+        "version": "1.8.2",
+        "commit": "441c65b1843118e764216cf3af4af5eb82ee3f31"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-182-qwen4-gsq-msi-20261210--uncalibrated-mtp1",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "rustingstrata",
+        "version": "1.8.2",
+        "commit": "441c65b1843118e764216cf3af4af5eb82ee3f31"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-182-qwen4-gsq-msi-20261210--uncalibrated-mtp2",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "rustingstrata",
+        "version": "1.8.2",
+        "commit": "441c65b1843118e764216cf3af4af5eb82ee3f31"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-182-qwen4-gsq-msi-20261210--uncalibrated-mtp3",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "rustingstrata",
+        "version": "1.8.2",
+        "commit": "441c65b1843118e764216cf3af4af5eb82ee3f31"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "bench-rs-182-qwen4-gsq-msi-20261210--uncalibrated-mtp4",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "rustingstrata",
+        "version": "1.8.2",
+        "commit": "441c65b1843118e764216cf3af4af5eb82ee3f31"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "model-eval-016-gsq-reused-reference-20261215",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.8.2-dynamic-kv-qsa377-pr400",
+        "commit": "b3cf97ccb5f3e1d2c16cc3461d5fafd651e9805b"
+      },
+      "model_attribution": {
+        "name": "Qwen4-35B-A3B-GSQ-RCO IQ3_XXS, Q8 PLE MTP1",
+        "quantization": "IQ3_XXS",
+        "sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "model-eval-016-swift-abliterated-gsq-rco-20261215",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.8.2-dynamic-kv-qsa377-pr400",
+        "commit": "b3cf97ccb5f3e1d2c16cc3461d5fafd651e9805b"
+      },
+      "model_attribution": {
+        "name": "SC117 Swift Abliterated Qwen4-35B-A3B GSQ-RCO IQ3_XXS",
+        "quantization": "IQ3_XXS",
+        "sha256": "8e7af66705ab4f3c015f88d12c2bb7ba48295af4ef6e182efb821cb53f0f42b5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    },
+    {
+      "local_run_id": "prod-qwen4-p1-long-context-20261204",
+      "external_submission_id": null,
+      "public_url": "https://github.com/Henkster72/atomic-llama-turbo/pull/1",
+      "publication_timestamp": "2026-12-17T15:43:00Z",
+      "submission_status": "published_public_report_pending_manual_VRAM_Ladder_review",
+      "engine_attribution": {
+        "name": "RustingStrata",
+        "version": "1.4.6-patched",
+        "commit": "ac44bb2d8f87325cb2775b58ecbcbc130a3f93cb"
+      },
+      "model_attribution": {
+        "name": "Qwen4 35B-A3B Heretic Q4_K_M",
+        "quantization": "Q4_K_M",
+        "sha256": "412000bbbca3f164ba0912a88ee0b6e24758221f40274ca7c73871738c2276d5"
+      },
+      "review_reason": "Not submitted through repochad-bench: engine attribution and historical/MTP schema do not support this record."
+    }
+  ],
+  "notes": "This tracker is publication metadata, not part of canonical benchmark records. Update explicitly after an external action or review."
+}
