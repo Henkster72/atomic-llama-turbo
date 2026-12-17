@@ -80,7 +80,7 @@ The dynamic KV campaign first recorded an allocation failure, then a corrected R
 
 ## Historical coverage
 
-The current Observatory index contains 126 normalized experiment/run records, 48 canonical model identities, 54 model/quantization pairs and seven registered engine identities (13 distinct label/version/backend signatures). Sixty-two run records contain measured prefill and decode values. Forty-seven contain at least one pair marked selected for comparison and not screening-only; these were reviewed as locally usable technical evidence. Local review is not independent validation.
+The current Observatory index contains 126 normalized experiment/run records, 48 canonical model identities, 54 model/quantization pairs and 13 explicit quantization labels. Seven registered engine identities have 13 distinct label/version/backend signatures. Sixty-two run records contain measured prefill and decode values. Forty-seven contain at least one pair marked selected for comparison and not screening-only; these were reviewed as locally usable technical evidence. Local review is not independent validation. Some model/quantization pairs have an unavailable quantization label.
 
 The represented history includes RustingStrata 1.4.4, 1.4.6, 1.5.2, 1.7.0, 1.8.1 and 1.8.2 candidates; llama.cpp CUDA; a llama.cpp TurboQuant fork; experimental llama.cpp MTP; Ollama; and HotRod. Models include Qwen4/Qwen3.6/Qwen3.8, Gemma 3/4, DeepSeek, ClinSeek, Inkling 2 Mini, Flint and other recorded variants. Qwen3.8/3.6, Gemma, Ollama and HotRod history is retained in the sanitized export where performance rows are available; differing prompt lengths and runtimes make most cross-engine comparisons non-comparable.
 
